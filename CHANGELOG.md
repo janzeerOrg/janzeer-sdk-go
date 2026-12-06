@@ -3,6 +3,12 @@
 All notable changes to this module. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the module follows [Semantic Versioning](https://semver.org/).
 
+## 0.1.9 — 2026-12-06
+
+Verified against node **0.1.16** (API 1.1.0 / protocol 3.4.0). No library change.
+
+- `SpecNode` is **0.1.16** (node 0.1.16: reliability release for operators — the embedded database repairs itself and keeps a daily snapshot, a validator that falls behind catches up; API 1.1.0 and the wire protocol are unchanged, so nothing changes for applications).
+
 ## 0.1.8 — 2026-11-25
 
 Verified against node **0.1.15** (API 1.1.0 / protocol 3.4.0). No library change.
