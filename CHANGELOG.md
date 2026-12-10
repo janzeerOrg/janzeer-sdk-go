@@ -3,6 +3,12 @@
 All notable changes to this module. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the module follows [Semantic Versioning](https://semver.org/).
 
+## 0.1.10 — 2026-12-10
+
+Verified against node **0.1.16** (API 1.1.0 / protocol 3.4.0). No library change.
+
+- Docs only: the README describes the network as a permissionless Layer-1.
+
 ## 0.1.9 — 2026-12-06
 
 Verified against node **0.1.16** (API 1.1.0 / protocol 3.4.0). No library change.

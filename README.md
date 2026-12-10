@@ -1,6 +1,6 @@
 # janzeer-sdk-go
 
-Official Go SDK for the [Janzeer](https://janzeer.org) blockchain — a stake-free, permissionless Layer-1 with
+Official Go SDK for the [Janzeer](https://janzeer.org) blockchain — a permissionless Layer-1 with
 instant finality. Wallet keys and signing, transaction builders, a REST client, JSON-RPC over HTTP and WebSocket
 subscriptions. Non-custodial by construction: keys never leave your process, the node only verifies.
 
@@ -8,7 +8,7 @@ subscriptions. Non-custodial by construction: keys never leave your process, the
 [![Go Reference](https://pkg.go.dev/badge/github.com/janzeerorg/janzeer-sdk-go.svg)](https://pkg.go.dev/github.com/janzeerorg/janzeer-sdk-go)
 
 ```bash
-go get github.com/janzeerorg/janzeer-sdk-go/...@v0.1.9
+go get github.com/janzeerorg/janzeer-sdk-go/...@v0.1.10
 ```
 
 The `/...` form fetches the sub-packages (`client`, `rpc`, `vault`) and their dependencies in one go. If you `go get` the root
