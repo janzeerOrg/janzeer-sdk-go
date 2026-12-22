@@ -13,3 +13,8 @@ var WalletParity []byte
 //
 //go:embed vault-fixture.json
 var VaultFixture []byte
+
+// AmountFormat is amount-format-vectors.json.
+//
+//go:embed amount-format-vectors.json
+var AmountFormat []byte

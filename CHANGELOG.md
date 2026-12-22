@@ -3,6 +3,13 @@
 All notable changes to this module. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the module follows [Semantic Versioning](https://semver.org/).
 
+## 0.1.11 — 2026-12-22
+
+Verified against node **0.1.16** (API 1.1.0 / protocol 3.4.0).
+
+- **Fixed: `FormatJNZ` printed `-0 JNZ`.** A negative amount that is zero after the cut (`"-0.001"` with `Decimals: 2`, or `"-0"`) now prints `0 JNZ`. Amounts that are not zero keep their sign.
+- **Shared formatting vectors.** `amount-format-vectors.json` from the conformance repository is vendored and tested: 45 formatting cases, 12 inputs that must be rejected (a negative `Decimals` still means none in Go, `NoDecimals`), 8 parsing cases. All five SDKs print the same strings.
+
 ## 0.1.10 — 2026-12-10
 
 Verified against node **0.1.16** (API 1.1.0 / protocol 3.4.0). No library change.

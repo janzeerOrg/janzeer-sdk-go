@@ -99,6 +99,9 @@ func FormatJNZ(amount string, o FormatOptions) (string, error) {
 	if len(frac) > decimals {
 		frac = frac[:decimals]
 	}
+	if neg && strings.Trim(whole+frac, "0") == "" {
+		neg = false // what is left after the cut is zero: "-0 JNZ" is not an amount anyone has
+	}
 	if o.KeepZeros {
 		frac += strings.Repeat("0", decimals-len(frac))
 	} else {

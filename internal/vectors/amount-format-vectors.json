@@ -1,0 +1,287 @@
+{
+ "description": "Display formatting of amounts (formatJnz / parseJnz): every SDK must print exactly `expected`. Options left out take their default: decimals 8, trim true, ticker true, group false. Digits beyond `decimals` are cut, never rounded. An amount that is zero after the cut carries no minus sign. `rejectedAmounts` must raise the SDK's amount error. `rejectedDecimals` must raise an argument error (Go: a negative Decimals means none, by design, and is not tested).",
+ "vectorsVersion": 1,
+ "ticker": "JNZ",
+ "format": [
+  {
+   "amount": "1.50000000",
+   "expected": "1.5 JNZ"
+  },
+  {
+   "amount": "1.5",
+   "expected": "1.5 JNZ"
+  },
+  {
+   "amount": "0",
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "0.00000000",
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "1",
+   "expected": "1 JNZ"
+  },
+  {
+   "amount": "0.00000001",
+   "expected": "0.00000001 JNZ"
+  },
+  {
+   "amount": "100000000",
+   "expected": "100000000 JNZ"
+  },
+  {
+   "amount": "1.123456789",
+   "expected": "1.12345678 JNZ"
+  },
+  {
+   "amount": "1",
+   "trim": false,
+   "expected": "1.00000000 JNZ"
+  },
+  {
+   "amount": "1.5",
+   "trim": false,
+   "expected": "1.50000000 JNZ"
+  },
+  {
+   "amount": "0",
+   "trim": false,
+   "expected": "0.00000000 JNZ"
+  },
+  {
+   "amount": "1.23456789",
+   "decimals": 2,
+   "expected": "1.23 JNZ"
+  },
+  {
+   "amount": "1.999",
+   "decimals": 2,
+   "expected": "1.99 JNZ"
+  },
+  {
+   "amount": "0.10",
+   "decimals": 1,
+   "expected": "0.1 JNZ"
+  },
+  {
+   "amount": "1.5",
+   "decimals": 4,
+   "trim": false,
+   "expected": "1.5000 JNZ"
+  },
+  {
+   "amount": "1.5",
+   "decimals": 12,
+   "trim": false,
+   "expected": "1.500000000000 JNZ"
+  },
+  {
+   "amount": "0.009",
+   "decimals": 2,
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "0.009",
+   "decimals": 2,
+   "trim": false,
+   "expected": "0.00 JNZ"
+  },
+  {
+   "amount": "1.999",
+   "decimals": 0,
+   "expected": "1 JNZ"
+  },
+  {
+   "amount": "1.999",
+   "decimals": 0,
+   "trim": false,
+   "expected": "1 JNZ"
+  },
+  {
+   "amount": "0.9",
+   "decimals": 0,
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "1234.5",
+   "group": true,
+   "ticker": false,
+   "expected": "1,234.5"
+  },
+  {
+   "amount": "100",
+   "group": true,
+   "expected": "100 JNZ"
+  },
+  {
+   "amount": "999",
+   "group": true,
+   "expected": "999 JNZ"
+  },
+  {
+   "amount": "1000",
+   "group": true,
+   "expected": "1,000 JNZ"
+  },
+  {
+   "amount": "12345",
+   "group": true,
+   "expected": "12,345 JNZ"
+  },
+  {
+   "amount": "123456",
+   "group": true,
+   "expected": "123,456 JNZ"
+  },
+  {
+   "amount": "1234567.89",
+   "group": true,
+   "expected": "1,234,567.89 JNZ"
+  },
+  {
+   "amount": "100000000",
+   "group": true,
+   "expected": "100,000,000 JNZ"
+  },
+  {
+   "amount": "999999.99999999",
+   "group": true,
+   "trim": false,
+   "expected": "999,999.99999999 JNZ"
+  },
+  {
+   "amount": "1234.5",
+   "ticker": false,
+   "expected": "1234.5"
+  },
+  {
+   "amount": "1000000",
+   "group": true,
+   "ticker": false,
+   "decimals": 2,
+   "trim": false,
+   "expected": "1,000,000.00"
+  },
+  {
+   "amount": "-1",
+   "expected": "-1 JNZ"
+  },
+  {
+   "amount": "-1234.5",
+   "group": true,
+   "expected": "-1,234.5 JNZ"
+  },
+  {
+   "amount": "-0.01",
+   "decimals": 2,
+   "expected": "-0.01 JNZ"
+  },
+  {
+   "amount": "-1.999",
+   "decimals": 0,
+   "expected": "-1 JNZ"
+  },
+  {
+   "amount": "-999999.5",
+   "group": true,
+   "trim": false,
+   "decimals": 2,
+   "expected": "-999,999.50 JNZ"
+  },
+  {
+   "amount": "-0",
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "-0.00000000",
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "-0.001",
+   "decimals": 2,
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "-0.001",
+   "decimals": 2,
+   "trim": false,
+   "expected": "0.00 JNZ"
+  },
+  {
+   "amount": "-0.019",
+   "decimals": 1,
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "-0.5",
+   "decimals": 0,
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "-0.00000001",
+   "decimals": 7,
+   "expected": "0 JNZ"
+  },
+  {
+   "amount": "-0",
+   "trim": false,
+   "decimals": 2,
+   "ticker": false,
+   "expected": "0.00"
+  }
+ ],
+ "rejectedAmounts": [
+  "",
+  "abc",
+  "1.",
+  ".5",
+  "1e3",
+  "+1",
+  "1,5",
+  "1 000",
+  "--1",
+  "1.2.3",
+  "0x10",
+  "１"
+ ],
+ "rejectedDecimals": [
+  -1,
+  -8
+ ],
+ "parse": [
+  {
+   "input": "1,234.5 JNZ",
+   "expected": "1234.5"
+  },
+  {
+   "input": "1234.5 jnz",
+   "expected": "1234.5"
+  },
+  {
+   "input": " 2 JNZ ",
+   "expected": "2"
+  },
+  {
+   "input": "1,000,000",
+   "expected": "1000000"
+  },
+  {
+   "input": "0.5",
+   "expected": "0.5"
+  },
+  {
+   "input": "7 JNZ",
+   "expected": "7"
+  },
+  {
+   "input": "1.50000000 JNZ",
+   "expected": "1.50000000"
+  },
+  {
+   "input": "-3 JNZ",
+   "expected": "-3"
+  }
+ ]
+}
