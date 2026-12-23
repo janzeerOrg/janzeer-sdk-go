@@ -3,6 +3,12 @@
 All notable changes to this module. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the module follows [Semantic Versioning](https://semver.org/).
 
+## 0.1.12 — 2026-12-23
+
+Verified against node **0.1.17** (API 1.1.0 / protocol 3.4.0). No library change.
+
+- `SpecNode` is **0.1.17** (node 0.1.17: a smaller ledger for operators — reward receipts are built on demand instead of stored, and the old rows are removed in the background; the API answers are identical byte for byte, API 1.1.0 and the wire protocol are unchanged).
+
 ## 0.1.11 — 2026-12-22
 
 Verified against node **0.1.16** (API 1.1.0 / protocol 3.4.0).
